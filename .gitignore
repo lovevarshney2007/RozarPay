@@ -1,0 +1,28 @@
+# Node modules (backend + frontend)
+node_modules/
+
+# Environment files (IMPORTANT)
+.env
+.env.local
+.env.development
+.env.production
+
+# Backend env
+backend/config/config.env
+
+# Build files
+dist/
+build/
+
+# Vite
+frontend/dist/
+frontend/.vite/
+
+# Logs
+*.log
+
+# OS / Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
